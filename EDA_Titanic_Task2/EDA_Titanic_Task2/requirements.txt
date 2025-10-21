@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+nbformat
+
+# seaborn optional (only for dataset loading if needed)
+seaborn
